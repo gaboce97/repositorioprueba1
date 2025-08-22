@@ -46,7 +46,7 @@ public class Semana7s2egundoejemplo {
                 break;
             
             case 'C':
-                System.out.println("Regular");
+                System.out.println("Regular ok");
                 break;
             
             case 'D':

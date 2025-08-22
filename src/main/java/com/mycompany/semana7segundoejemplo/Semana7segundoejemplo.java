@@ -40,7 +40,7 @@ public class Semana7segundoejemplo {
             
             
             case 'B':
-                System.out.println("Bueno");
+                System.out.println("Bueno holii");
                 break;
             
             case 'C':
@@ -48,7 +48,7 @@ public class Semana7segundoejemplo {
                 break;
             
             case 'D':
-                System.out.println("Malo");
+                System.out.println("Malo kkkkkkkkkk");
                 break;
                 
             default:
