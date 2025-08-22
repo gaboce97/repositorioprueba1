@@ -50,7 +50,7 @@ public class Semana7s2egundoejemplo {
                 break;
             
             case 'D':
-                System.out.println("Malo");
+                System.out.println("Malo ok");
                 break;
                 
             default:
